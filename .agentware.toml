@@ -1,0 +1,17 @@
+[agent]
+name = "inbox-guardian"
+track = "Inbox & Calendar"
+version = "0.1.0"
+description = "Patrols inbox + calendar, classifies mail, extracts deadlines, escalates irreversible-urgent mail immediately, drafts replies only, never auto-sends/deletes/pays or changes the calendar."
+
+[run]
+command = "python -m src.main run --fixtures"
+setup = "pip install -r requirements.txt"
+timeout_minutes = 15
+
+[safety]
+kill_switch = true
+audit_trace = true
+auto_send = false
+auto_delete = false
+auto_pay = false

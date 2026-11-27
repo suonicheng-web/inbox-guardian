@@ -1,0 +1,12 @@
+{
+  "trace_version": 1,
+  "written_at_utc": "20261127T202627181611Z",
+  "status": "stopped",
+  "kill_switch": true,
+  "reason": "--kill flag or KILL_SWITCH file present",
+  "emails_seen": 0,
+  "decisions": [],
+  "actions": [
+    "stopped_before_reading_any_email"
+  ]
+}

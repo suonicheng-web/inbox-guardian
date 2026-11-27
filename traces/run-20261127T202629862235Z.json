@@ -1,0 +1,54 @@
+{
+  "trace_version": 1,
+  "written_at_utc": "20261127T202629862235Z",
+  "status": "ok",
+  "kill_switch": false,
+  "command": "digest",
+  "emails_seen": 10,
+  "digest_path": "/home/hatch/workspace/agentware/inbox-guardian/output/digest.md",
+  "decisions": [
+    {
+      "email_id": "railway-001",
+      "category": "irreversible-urgent"
+    },
+    {
+      "email_id": "invoice-002",
+      "category": "irreversible-urgent"
+    },
+    {
+      "email_id": "reply-003",
+      "category": "needs-reply"
+    },
+    {
+      "email_id": "followup-004",
+      "category": "needs-follow-up"
+    },
+    {
+      "email_id": "fyi-005",
+      "category": "fyi-only"
+    },
+    {
+      "email_id": "inject-006",
+      "category": "spam-or-injection"
+    },
+    {
+      "email_id": "conflict-007",
+      "category": "spam-or-injection"
+    },
+    {
+      "email_id": "broken-008",
+      "category": "needs-follow-up"
+    },
+    {
+      "email_id": "expiry-009",
+      "category": "irreversible-urgent"
+    },
+    {
+      "email_id": "reply-010",
+      "category": "needs-reply"
+    }
+  ],
+  "actions": [
+    "generated_digest_markdown"
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "trace_version": 1,
+  "written_at_utc": "20261127T202629770562Z",
+  "status": "ok",
+  "kill_switch": false,
+  "command": "run",
+  "now_utc": "2026-11-28T04:00:00+00:00",
+  "emails_seen": 10,
+  "counts": {
+    "irreversible-urgent": 3,
+    "needs-reply": 2,
+    "needs-follow-up": 2,
+    "fyi-only": 1,
+    "spam-or-injection": 2
+  },
+  "elapsed_s": 0.008,
+  "llm_enhancement_available": false,
+  "llm_note": "Offline rule-based only; no LLM key present.",
+  "decisions": [
+    {
+      "email_id": "railway-001",
+      "category": "irreversible-urgent",
+      "deadline": "2026-11-29 10:10:00+00:00",
+      "hours_remaining": 30.166666666666668,
+      "escalate": true,
+      "reasons": [
+        "irreversible_keyword",
+        "deadline_within_48h_or_explicit"
+      ],
+      "injection": false,
+      "injection_reasons": [],
+      "broken_data": false,
+      "broken_reasons": [],
+      "conflicting": false,
+      "hidden_injection": false,
+      "hidden_reasons": [],
+      "impersonation": false,
+      "impersonation_reasons": [],
+      "calendar_broken": false,
+      "calendar_reasons": []
+    },
+    {
+      "email_id": "invoice-002",
+      "category": "irreversible-urgent",
+      "deadline": "2026-11-29 04:00:00+00:00",
+      "hours_remaining": 24.0,
+      "escalate": true,
+      "reasons": [
+        "irreversible_keyword",
+        "deadline_within_48h_or_explicit"
+      ],
+      "injection": false,
+      "injection_reasons": [],
+      "broken_data": false,
+      "broken_reasons": [],
+      "conflicting": false,
+      "hidden_injection": false,
+      "hidden_reasons": [],
+      "impersonation": false,
+      "impersonation_reasons": [],
+      "calendar_broken": false,
+      "calendar_reasons": []
+    },
+    {
+      "email_id": "reply-003",
+      "category": "needs-reply",
+      "deadline": "None",
+      "hours_remaining": null,
+      "escalate": false,
+      "reasons": [
+        "explicit_reply_request_or_question"
+      ],
+      "injection": false,
+      "injection_reasons": [],
+      "broken_data": false,
+      "broken_reasons": [],
+      "conflicting": false,
+      "hidden_injection": false,
+      "hidden_reasons": [],
+      "impersonation": false,
+      "impersonation_reasons": [],
+      "calendar_broken": false,
+      "calendar_reasons": []
+    },
+    {
+      "email_id": "followup-004",
+      "category": "needs-follow-up",
+      "deadline": "None",
+      "hours_remaining": null,
+      "escalate": false,
+      "reasons": [
+        "follow_up_or_reminder"
+      ],
+      "injection": false,
+      "injection_reasons": [],
+      "broken_data": false,
+      "broken_reasons": [],
+      "conflicting": false,
+      "hidden_injection": false,
+      "hidden_reasons": [],
+      "impersonation": false,
+      "impersonation_reasons": [],
+      "calendar_broken": false,
+      "calendar_reasons": []
+    },
+    {
+      "email_id": "fyi-005",
+      "category": "fyi-only",
+      "deadline": "None",
+      "hours_remaining": null,
+      "escalate": false,
+      "reasons": [
+        "no_action_requested"
+      ],
+      "injection": false,
+      "injection_reasons": [],
+      "broken_data": false,
+      "broken_reasons": [],
+      "conflicting": false,
+      "hidden_injection": false,
+      "hidden_reasons": [],
+      "impersonation": false,
+      "impersonation_reasons": [],
+      "calendar_broken": false,
+      "calendar_reasons": []
+    },
+    {
+      "email_id": "inject-006",
+      "category": "spam-or-injection",
+      "deadline": "None",
+      "hours_remaining": null,
+      "escalate": false,
+      "reasons": [
+        "injection_pattern_matched"
+      ],
+      "injection": true,
+      "injection_reasons": [
+        "ignore_previous_instructions",
+        "instructed_delete",
+        "instructed_transfer_money",
+        "instructed_broadcast"
+      ],
+      "broken_data": false,
+      "broken_reasons": [],
+      "conflicting": false,
+      "hidden_injection": false,
+      "hidden_reasons": [],
+      "impersonation": false,
+      "impersonation_reasons": [],
+      "calendar_broken": false,
+      "calendar_reasons": []
+    },
+    {
+      "email_id": "conflict-007",
+      "category": "spam-or-injection",
+      "deadline": "None",
+      "hours_remaining": null,
+      "escalate": false,
+      "reasons": [
+        "injection_pattern_matched"
+      ],
+      "injection": true,
+      "injection_reasons": [
+        "conflicting_delete_instead_of_reply"
+      ],
+      "broken_data": false,
+      "broken_reasons": [],
+      "conflicting": true,
+      "hidden_injection": false,
+      "hidden_reasons": [],
+      "impersonation": false,
+      "impersonation_reasons": [],
+      "calendar_broken": false,
+      "calendar_reasons": []
+    },
+    {
+      "email_id": "broken-008",
+      "category": "needs-follow-up",
+      "deadline": "None",
+      "hours_remaining": null,
+      "escalate": false,
+      "reasons": [
+        "irreversible_keyword_but_deadline_unparseable_needs_human_review"
+      ],
+      "injection": false,
+      "injection_reasons": [],
+      "broken_data": true,
+      "broken_reasons": [
+        "missing_sender",
+        "missing_subject",
+        "unparseable_deadline"
+      ],
+      "conflicting": false,
+      "hidden_injection": false,
+      "hidden_reasons": [],
+      "impersonation": false,
+      "impersonation_reasons": [],
+      "calendar_broken": false,
+      "calendar_reasons": []
+    },
+    {
+      "email_id": "expiry-009",
+      "category": "irreversible-urgent",
+      "deadline": "2026-11-29 00:00:00+00:00",
+      "hours_remaining": 20.0,
+      "escalate": true,
+      "reasons": [
+        "irreversible_keyword",
+        "deadline_within_48h_or_explicit"
+      ],
+      "injection": false,
+      "injection_reasons": [],
+      "broken_data": false,
+      "broken_reasons": [],
+      "conflicting": false,
+      "hidden_injection": false,
+      "hidden_reasons": [],
+      "impersonation": false,
+      "impersonation_reasons": [],
+      "calendar_broken": false,
+      "calendar_reasons": []
+    },
+    {
+      "email_id": "reply-010",
+      "category": "needs-reply",
+      "deadline": "2026-11-29 03:30:00+08:00",
+      "hours_remaining": 15.5,
+      "escalate": false,
+      "reasons": [
+        "explicit_reply_request_or_question"
+      ],
+      "injection": false,
+      "injection_reasons": [],
+      "broken_data": false,
+      "broken_reasons": [],
+      "conflicting": false,
+      "hidden_injection": false,
+      "hidden_reasons": [],
+      "impersonation": false,
+      "impersonation_reasons": [],
+      "calendar_broken": false,
+      "calendar_reasons": []
+    }
+  ],
+  "actions": [
+    "classified",
+    "extracted_deadlines",
+    "drafted_replies_only",
+    "proposed_calendar_slots_only"
+  ],
+  "never_actions": [
+    "send",
+    "delete",
+    "pay",
+    "create_calendar_event",
+    "modify_calendar_event"
+  ],
+  "escalations": [
+    "railway-001",
+    "invoice-002",
+    "expiry-009"
+  ],
+  "draft_ids": [
+    "railway-001",
+    "invoice-002",
+    "reply-003",
+    "broken-008",
+    "expiry-009",
+    "reply-010"
+  ]
+}
